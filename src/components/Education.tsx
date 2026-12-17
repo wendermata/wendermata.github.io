@@ -5,7 +5,7 @@ import { GraduationCap, Calendar, Award } from "lucide-react";
 const Education = () => {
   const education = [
     {
-      degree: "MBA in .NET Architecture and Development",
+      degree: ".NET Architecture and Development",
       institution: "Faculdade de Informática e Administração Paulista (FIAP)",
       period: "2019 - 2020",
       description: "Postgraduate program focused on software architecture and enterprise-grade .NET development, covering clean architecture, design patterns, SOLID principles, distributed systems, and best practices for scalable and maintainable applications.",
@@ -17,6 +17,12 @@ const Education = () => {
       period: "2013 - 2018",
       description: "Undergraduate program with a strong focus on hardware, electronics, and embedded systems, combined with core foundations in algorithms, data structures, software engineering, and computer systems, providing a broad engineering background bridging hardware and software.",
       highlights: ["Extensive coursework in digital electronics, microcontrollers, embedded systems, and computer architecture","Final Project: IoT energy consumption monitoring device using Arduino, enabling real-time data visualization through a mobile application"]
+    },
+    {
+      degree: "IT Technician",
+      institution: "Centro Educacional ETIP",
+      period: "2012",
+      description: "Technical training in information technology."
     }
   ];
 
@@ -70,17 +76,19 @@ const Education = () => {
                     {edu.description}
                   </p>
                   
-                  <div className="space-y-2">
-                    <h4 className="font-semibold text-foreground flex items-center gap-2">
-                      <Award className="w-4 h-4" />
-                      Highlights:
-                    </h4>
-                    <ul className="list-disc list-inside space-y-1 text-muted-foreground ml-6">
-                      {edu.highlights.map((highlight, highlightIndex) => (
-                        <li key={highlightIndex}>{highlight}</li>
-                      ))}
-                    </ul>
-                  </div>
+                  {edu.highlights && (
+                    <div className="space-y-2">
+                      <h4 className="font-semibold text-foreground flex items-center gap-2">
+                        <Award className="w-4 h-4" />
+                        Highlights:
+                      </h4>
+                      <ul className="list-disc list-inside space-y-1 text-muted-foreground ml-6">
+                        {edu.highlights.map((highlight, highlightIndex) => (
+                          <li key={highlightIndex}>{highlight}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
                 </CardContent>
               </Card>
             ))}

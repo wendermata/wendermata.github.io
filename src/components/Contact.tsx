@@ -29,7 +29,7 @@ const Contact = () => {
       icon: <Linkedin className="w-6 h-6" />,
       label: "LinkedIn",
       value: "/in/wender-mata",
-      link: "https://linkedin.com/in/wender-mata",
+      link: "https://www.linkedin.com/in/wender-mata/",
       color: "hover:text-blue-600"
     },
   ];

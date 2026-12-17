@@ -1,28 +1,28 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Code, Coffee, Users, Zap } from "lucide-react";
+import { Code, Layers, Users, Zap } from "lucide-react";
 import profilePicture from "@/assets/profile.png";
 
 const About = () => {
   const skills = [
     {
       icon: <Code className="w-8 h-8 text-primary" />,
-      title: "Development",
-      description: "Specialist in modern technologies like .NET(C#), SQL & NoSQL databases, and cloud computing"
+      title: "Backend Development",
+      description: "I build C# and .NET services around the business rules they enforce."
     },
     {
       icon: <Zap className="w-8 h-8 text-primary" />,
-      title: "Performance",
-      description: "Focused on creating fast, scalable applications applying best practices and optimization techniques"
+      title: "Distributed Systems",
+      description: "I connect microservices through event-driven architectures using Kafka and RabbitMQ."
     },
     {
       icon: <Users className="w-8 h-8 text-primary" />,
-      title: "Collaboration",
-      description: "Experience in teamwork, agile methodologies, and technical leadership"
+      title: "Technical Leadership",
+      description: "I work with product and engineering teams to make architecture decisions."
     },
     {
-      icon: <Coffee className="w-8 h-8 text-primary" />,
-      title: "Dedication",
-      description: "Passionate about technology and always seeking to learn new tools and methodologies"
+      icon: <Layers className="w-8 h-8 text-primary" />,
+      title: "Domain-Driven Design",
+      description: "I use domain models to translate complex business processes into software."
     }
   ];
 
@@ -34,9 +34,7 @@ const About = () => {
             About Me
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            I am a software engineer passionate about creating technological solutions that make a difference. 
-            With years of experience in the market, I have dedicated myself to delivering high-quality projects 
-            and staying updated with the latest development trends.
+            I’m a technical lead and software engineer with 8+ years of experience building backend systems for financial services and logistics.
           </p>
         </div>
         
@@ -86,14 +84,10 @@ const About = () => {
                     My Journey
                   </h3>
                   <p className="text-muted-foreground mb-4 leading-relaxed">
-                    I started my career in development over 7 years ago, always focused 
-                    on modern web technologies. During this period, I had the opportunity to 
-                    work on challenging projects with multidisciplinary teams.
+                    At Itaú Unibanco, I optimized batch jobs and maintained legacy systems on AWS. At XP Inc., I built financial microservices using Kafka and MongoDB. I then led the move to a ledger-based inventory system at Mottu.
                   </p>
                   <p className="text-muted-foreground mb-6 leading-relaxed">
-                    Currently, I work as a software engineer, contributing to the 
-                    growth of companies through innovative technological solutions and 
-                    efficient development processes.
+                    Today, I’m an Associate Director in BTG Pactual’s Commodities business. I write code, guide architecture decisions and work with business teams to model how trades, contracts and payments fit together.
                   </p>
                   
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -103,15 +97,15 @@ const About = () => {
                     </div>
                     <div className="bg-accent/10 p-4 rounded-lg">
                       <h4 className="font-semibold text-accent mb-2">Database</h4>
-                      <p className="text-sm text-muted-foreground"> PostgreSQL, MongoDB, MS SQL</p>
+                      <p className="text-sm text-muted-foreground"> PostgreSQL, MongoDB, Oracle, SQL Server</p>
                     </div>
                     <div className="bg-violet-500/10 p-4 rounded-lg">
                       <h4 className="font-semibold text-violet-500 mb-2">DevOps</h4>
-                      <p className="text-sm text-muted-foreground">Docker, AWS, Azure, CI/CD, Git, GitHub Actions, Terraforms</p>
+                      <p className="text-sm text-muted-foreground">Docker, AWS, Azure, CI/CD, Git, GitHub Actions, Terraform</p>
                     </div>
                     <div className="bg-teal-500/10 p-4 rounded-lg">
-                      <h4 className="font-semibold text-teal-500 mb-2">Platform Engineering</h4>
-                      <p className="text-sm text-muted-foreground">RabbitMQ, Kafka, Redis, Grafana, Datadog</p>
+                      <h4 className="font-semibold text-teal-500 mb-2">Messaging & Caching</h4>
+                      <p className="text-sm text-muted-foreground">RabbitMQ, Kafka, Redis</p>
                     </div>
                   </div>
                 </div>

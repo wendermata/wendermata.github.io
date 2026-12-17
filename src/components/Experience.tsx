@@ -5,27 +5,35 @@ import { Building, Calendar, MapPin } from "lucide-react";
 const Experience = () => {
   const experiences = [
     {
-      company: "Mottu Company",
-      position: "Sr. Software Engineer",
-      period: "2024 - Present",
-      location: "São Paulo, SP - Brazil",
-      description: "Working on backend development for the Warehouse Inventory team, focusing on optimizing stock control, system integrations, and data flow reliability. Collaborating to solve divergences in stock management and enhance overall system performance.",
-      technologies: [".NET", "C#", "AWS", "PostgreSQL", "MongoDB", "Docker", "RabbitMQ", "Pub/Sub"]
+      company: "BTG Pactual",
+      position: "Associate Director",
+      period: "Jun 2026 – Present",
+      location: "São Paulo, Brazil · Hybrid",
+      description: "I lead technology initiatives for agricultural commodities trading. I redesigned client and counterparty onboarding, cutting turnaround time by about 30%. I now lead work on purchase contracts, payment controls and SAP integration for the primary cost management project.",
+      technologies: ["Commodities Trading", "Client Onboarding", "Systems Integration", "SAP"]
+    },
+    {
+      company: "Mottu",
+      position: "Senior Software Engineer",
+      period: "Sep 2024 – May 2026",
+      location: "São Paulo, Brazil · Hybrid",
+      description: "I resolved a R$1 million stock discrepancy across financial systems and led the move to a ledger that made individual inventory movements easier to trace and audit. I built distributed services to keep warehouse and financial records in sync.",
+      technologies: [".NET", "C#", "RabbitMQ", "Redis", "PostgreSQL", "MongoDB"]
     },
     {
       company: "XP Inc.",
       position: "Software Engineer",
-      period: "2023 - 2024",
-      location: "Remote",
-      description: "Developing new solutions using best practices such as Clean Architecture and SOLID principles. Working on microservices-based development, utilizing Redis for caching and Kafka for messaging. Experience with MongoDB and configuring and adjusting CI/CD pipelines using Terraform.",
-      technologies: ["NET", "MongoDB", "Kafka", "C#", "Azure DevOps", "Redis", "Terraform"]
+      period: "Jul 2023 – Aug 2024",
+      location: "São Paulo, Brazil · Remote",
+      description: "I built .NET microservices for financial products, used Redis to cache frequent queries and connected services through Kafka. I also worked with MongoDB and maintained CI/CD pipelines using Terraform.",
+      technologies: [".NET", "MongoDB", "Kafka", "C#", "Azure DevOps", "Redis", "Terraform"]
     },
     {
       company: "Itaú Unibanco",
-      position: "Jr. Software Engineer",
-      period: "2021 - 2023",
-      location: "São Paulo, SP - Brazil",
-      description: "Maintaining legacy projects using .NET Full Framework. Expertise in managing ORACLE and MSSQL databases. Responsible for adjusting and optimizing batch routines. Working with Cloud technologies (AWS), including the creation and maintenance of Lambdas, EC2, and RDS. Skilled in ensuring service continuity and operational efficiency of systems.",
+      position: "Junior Software Engineer",
+      period: "Jan 2021 – Jul 2023",
+      location: "Remote",
+      description: "I maintained legacy .NET Framework applications, optimized batch jobs and managed Oracle and SQL Server databases. I also supported AWS workloads using Lambda, EC2 and RDS.",
       technologies: [".NET", "C#", "VB.NET", "WCF", "Oracle DB", "MSSQL", "AWS", "Python"]
     }
   ];
@@ -38,8 +46,7 @@ const Experience = () => {
             Professional Experience
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            A journey built with dedication, continuous learning, and challenging projects 
-            that contributed to my professional growth.
+            From banking and warehouse inventory to agricultural commodities trading.
           </p>
         </div>
 
