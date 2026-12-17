@@ -9,7 +9,7 @@ const Experience = () => {
       position: "Associate Director",
       period: "Jun 2026 – Present",
       location: "São Paulo, Brazil · Hybrid",
-      description: "A redesign of client and counterparty onboarding cut turnaround time by about 30%. Current work focuses on purchase contracts, payment controls and SAP integration to track the cost of agricultural commodities.",
+      description: "Engineering work at BTG Pactual supports trading in corn, soybeans, sugar and cotton in Brazil and abroad. Simplifying client and counterparty onboarding cut turnaround time by about 30%. The current project connects purchase contracts with farms and other counterparties to payment controls and internal SAP systems so teams can track procurement costs.",
       technologies: ["C#", ".NET", "Angular", "AWS", "PostgreSQL", "SQL Server", "IaC", "SAP"]
     },
     {
@@ -17,7 +17,7 @@ const Experience = () => {
       position: "Senior Software Engineer",
       period: "Sep 2024 – May 2026",
       location: "São Paulo, Brazil · Hybrid",
-      description: "Reconciling warehouse and financial records resolved a R$1 million inventory discrepancy. A new inventory ledger made individual stock movements easier to trace and audit.",
+      description: "The Warehouse Inventory team modernized stock control by moving to a ledger that records each inventory movement, making stock balances easier to trace and audit. Leading that transition involved building distributed .NET services that used RabbitMQ to keep warehouse and financial records in sync. Correcting inconsistencies across those systems resolved an inventory discrepancy of R$1 million.",
       technologies: [".NET", "C#", "RabbitMQ", "Redis", "PostgreSQL", "MongoDB"]
     },
     {
@@ -25,7 +25,7 @@ const Experience = () => {
       position: "Software Engineer",
       period: "Jul 2023 – Aug 2024",
       location: "São Paulo, Brazil · Remote",
-      description: "Financial microservices built with .NET used Kafka for asynchronous messaging, Redis to cache frequent queries and MongoDB for storage. Terraform supported infrastructure provisioning through CI/CD pipelines.",
+      description: "At XP, .NET microservices supported financial products with high volumes of recurring queries. Redis caching sped up frequent requests, while asynchronous messaging through Apache Kafka let services exchange data without waiting for a response. Services that needed flexible schemas and high availability used MongoDB. The work also included configuring and maintaining CI/CD pipelines with Terraform.",
       technologies: [".NET", "MongoDB", "Kafka", "C#", "Azure DevOps", "Redis", "Terraform"]
     },
     {
@@ -33,7 +33,7 @@ const Experience = () => {
       position: "Junior Software Engineer",
       period: "Jan 2021 – Jul 2023",
       location: "Remote",
-      description: "Work on legacy .NET Framework applications included optimizing batch jobs and maintaining Oracle and SQL Server databases. Cloud operations covered AWS Lambda, EC2 and RDS.",
+      description: "Keeping critical banking systems running during a gradual infrastructure upgrade meant maintaining legacy .NET Framework applications alongside newer cloud services. Tuning Oracle and SQL Server queries and revising batch routines reduced processing time. The role also covered developing Lambda functions, managing EC2 instances and RDS databases, controlling access through AWS IAM and resolving production incidents.",
       technologies: [".NET", "C#", "VB.NET", "WCF", "Oracle DB", "SQL Server", "AWS", "Python"]
     }
   ];
