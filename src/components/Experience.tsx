@@ -10,7 +10,7 @@ const Experience = () => {
       period: "Jun 2026 – Present",
       location: "São Paulo, Brazil · Hybrid",
       description: "I lead technology initiatives for agricultural commodities trading. I redesigned client and counterparty onboarding, cutting turnaround time by about 30%. I now lead work on purchase contracts, payment controls and SAP integration for the primary cost management project.",
-      technologies: ["Commodities Trading", "Client Onboarding", "Systems Integration", "SAP"]
+      technologies: ["SAP"]
     },
     {
       company: "Mottu",
