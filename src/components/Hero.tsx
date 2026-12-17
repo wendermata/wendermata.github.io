@@ -23,13 +23,12 @@ const Hero = () => {
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
             Wender Mata
             <span className="block bg-gradient-to-r from-white to-accent bg-clip-text text-transparent">
-              Senior Software Engineer
+              Software Engineer
             </span>
           </h1>
           
-          <p className="text-xl md:text-2xl mb-8 text-white/90 max-w-2xl mx-auto leading-relaxed">
-            Associate Director at BTG Pactual
-            <span className="block mt-2 text-lg">C# &amp; .NET · Backend Development · Microservices · Distributed Systems · Software Architecture</span>
+          <p className="text-lg mb-8 text-white/90 max-w-2xl mx-auto leading-relaxed">
+            C# &amp; .NET · Backend Development · Microservices · Distributed Systems · Software Architecture
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">

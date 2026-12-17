@@ -9,7 +9,7 @@ const Experience = () => {
       position: "Associate Director",
       period: "Jun 2026 – Present",
       location: "São Paulo, Brazil · Hybrid",
-      description: "Engineering work at BTG Pactual supports trading in corn, soybeans, sugar and cotton in Brazil and abroad. Simplifying client and counterparty onboarding cut turnaround time by about 30%. The current project connects purchase contracts with farms and other counterparties to payment controls and internal SAP systems so teams can track procurement costs.",
+      description: "Responsible for business and technology initiatives within BTG Pactual’s Commodities business, supporting domestic and international trading in corn, soybeans, sugar, and cotton. Redesigned key stages of client and counterparty onboarding, reducing turnaround time by approximately 30%. Currently leading initiatives to manage primary costs, covering purchase contracts with counterparties and farms, payment controls, and integration with BTG Pactual’s internal SAP systems.",
       technologies: ["C#", ".NET", "Angular", "AWS", "PostgreSQL", "SQL Server", "IaC", "SAP"]
     },
     {
@@ -17,7 +17,7 @@ const Experience = () => {
       position: "Senior Software Engineer",
       period: "Sep 2024 – May 2026",
       location: "São Paulo, Brazil · Hybrid",
-      description: "The Warehouse Inventory team modernized stock control by moving to a ledger that records each inventory movement, making stock balances easier to trace and audit. Leading that transition involved building distributed .NET services that used RabbitMQ to keep warehouse and financial records in sync. Correcting inconsistencies across those systems resolved an inventory discrepancy of R$1 million.",
+      description: "Developed backend services for the Warehouse Inventory team to support stock control and cross-platform financial data integration. Resolved a R$1 million stock balance discrepancy by identifying and fixing data inconsistencies across integrated financial systems. Led the modernization of inventory control, implementing a ledger-based architecture for fine-grained stock tracking and improved auditability. Built distributed services using .NET, RabbitMQ, Redis, PostgreSQL, and MongoDB.",
       technologies: [".NET", "C#", "RabbitMQ", "Redis", "PostgreSQL", "MongoDB"]
     },
     {
@@ -25,7 +25,7 @@ const Experience = () => {
       position: "Software Engineer",
       period: "Jul 2023 – Aug 2024",
       location: "São Paulo, Brazil · Remote",
-      description: "At XP, .NET microservices supported financial products with high volumes of recurring queries. Redis caching sped up frequent requests, while asynchronous messaging through Apache Kafka let services exchange data without waiting for a response. Services that needed flexible schemas and high availability used MongoDB. The work also included configuring and maintaining CI/CD pipelines with Terraform.",
+      description: "Developed .NET microservices for financial products following Clean Architecture and SOLID principles. Implemented caching strategies with Redis to optimize performance for high-frequency queries and integrated systems through asynchronous messaging with Apache Kafka. Used MongoDB for services requiring schema flexibility and high availability. Configured and maintained CI/CD pipelines using Terraform, contributing to faster and safer delivery cycles.",
       technologies: [".NET", "MongoDB", "Kafka", "C#", "Azure DevOps", "Redis", "Terraform"]
     },
     {
@@ -33,7 +33,7 @@ const Experience = () => {
       position: "Junior Software Engineer",
       period: "Jan 2021 – Jul 2023",
       location: "Remote",
-      description: "Keeping critical banking systems running during a gradual infrastructure upgrade meant maintaining legacy .NET Framework applications alongside newer cloud services. Tuning Oracle and SQL Server queries and revising batch routines reduced processing time. The role also covered developing Lambda functions, managing EC2 instances and RDS databases, controlling access through AWS IAM and resolving production incidents.",
+      description: "Maintained and enhanced critical banking systems built on the .NET Framework. Optimized Oracle and SQL Server queries and adjusted batch routines to reduce processing time. Developed and maintained AWS Lambda functions, EC2 instances, and RDS databases as part of the bank’s gradual infrastructure modernization. Managed access and permissions through AWS IAM, monitored system health, and resolved production incidents.",
       technologies: [".NET", "C#", "VB.NET", "WCF", "Oracle DB", "SQL Server", "AWS", "Python"]
     }
   ];
