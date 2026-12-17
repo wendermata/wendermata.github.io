@@ -49,8 +49,7 @@ const Contact = () => {
             Let's Talk?
           </h2>
           <p className="text-xl text-white/90 max-w-3xl mx-auto leading-relaxed">
-            I am always open to new opportunities and interesting projects. 
-            Get in touch to discuss how I can contribute to your next project.
+            Get in touch about engineering roles, technical partnerships or software architecture.
           </p>
         </div>
 
@@ -117,14 +116,11 @@ const Contact = () => {
             <Card className="bg-white/10 backdrop-blur-md border-white/20">
               <CardContent className="p-8 h-full flex flex-col justify-center">
                 <h3 className="text-2xl font-semibold text-white mb-6">
-                  Ready to get started?
+                  Have a project in mind?
                 </h3>
                 
                 <p className="text-white/90 leading-relaxed mb-8">
-                  I have experience developing customized solutions that meet 
-                  the specific needs of each project. Whether creating a new 
-                  application from scratch or improving an existing system, I can help 
-                  transform your ideas into reality.
+                  Share a brief overview of the system, the technical challenge and the outcome you want to achieve.
                 </p>
                 
                 <div className="space-y-4">
@@ -139,7 +135,7 @@ const Contact = () => {
                 
                 <div className="mt-8 p-4 bg-white/5 rounded-lg border border-white/10">
                   <p className="text-white/80 text-sm text-center">
-                    <strong>Response time:</strong> I usually respond within 24 hours
+                    Typical response time is under 24 hours.
                   </p>
                 </div>
               </CardContent>

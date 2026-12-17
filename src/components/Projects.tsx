@@ -40,8 +40,7 @@ const Projects = () => {
             GitHub Projects
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            A selection of my most relevant projects, demonstrating different technologies 
-            and development approaches.
+            Explore the technologies and design choices behind selected projects.
           </p>
         </div>
 

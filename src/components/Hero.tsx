@@ -39,7 +39,7 @@ const Hero = () => {
               className="bg-white/20 text-white border-white/30 hover:bg-white/30 backdrop-blur-sm transition-all duration-300"
               onClick={() => scrollToSection('about')}
             >
-              Learn about my journey
+              View professional profile
             </Button>
             <Button 
               variant="outline" 

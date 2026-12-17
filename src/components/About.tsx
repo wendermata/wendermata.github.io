@@ -7,22 +7,22 @@ const About = () => {
     {
       icon: <Code className="w-8 h-8 text-primary" />,
       title: "Backend Development",
-      description: "I build C# and .NET services around the business rules they enforce."
+      description: "Backend services and APIs built with C# and .NET."
     },
     {
       icon: <Zap className="w-8 h-8 text-primary" />,
       title: "Distributed Systems",
-      description: "I connect microservices through event-driven architectures using Kafka and RabbitMQ."
+      description: "Event-driven microservices that communicate through Kafka and RabbitMQ."
     },
     {
       icon: <Users className="w-8 h-8 text-primary" />,
       title: "Technical Leadership",
-      description: "I work with product and engineering teams to make architecture decisions."
+      description: "Joint architecture decisions with product and engineering teams."
     },
     {
       icon: <Layers className="w-8 h-8 text-primary" />,
       title: "Domain-Driven Design",
-      description: "I use domain models to translate complex business processes into software."
+      description: "Domain models that express business rules in the language of domain experts."
     }
   ];
 
@@ -31,10 +31,10 @@ const About = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            About Me
+            Professional Profile
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            I’m a technical lead and software engineer with 8+ years of experience building backend systems for financial services and logistics.
+            Software engineer and technical lead with 8+ years of experience building backend systems for financial services and logistics.
           </p>
         </div>
         
@@ -81,13 +81,13 @@ const About = () => {
                 
                 <div className="lg:col-span-2">
                   <h3 className="text-2xl font-semibold text-foreground mb-6">
-                    My Journey
+                    Engineering Background
                   </h3>
                   <p className="text-muted-foreground mb-4 leading-relaxed">
-                    At Itaú Unibanco, I optimized batch jobs and maintained legacy systems on AWS. At XP Inc., I built financial microservices using Kafka and MongoDB. I then led the move to a ledger-based inventory system at Mottu.
+                    Experience ranges from maintaining legacy .NET Framework applications to designing microservices and event-driven architectures. Financial systems have covered treasury operations, asset liquidity management, mortgage lending, home equity loans and accounting integrations with ERP systems.
                   </p>
                   <p className="text-muted-foreground mb-6 leading-relaxed">
-                    Today, I’m an Associate Director in BTG Pactual’s Commodities business. I write code, guide architecture decisions and work with business teams to model how trades, contracts and payments fit together.
+                    Logistics projects involved warehouse and transportation management systems (WMS and TMS). Current work at BTG Pactual focuses on agricultural commodities trading, from purchase contracts to payment controls.
                   </p>
                   
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

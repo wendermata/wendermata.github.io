@@ -166,9 +166,7 @@ const Courses = () => {
               Continuous Learning
             </h3>
             <p className="text-muted-foreground leading-relaxed">
-              I believe that learning is a continuous process. I am always seeking new 
-              knowledge and opportunities to develop professionally. Currently, 
-              I am studying serverless architectures and mobile development with React Native.
+              Current areas of study include serverless architectures and mobile development with React Native.
             </p>
           </div>
         </div>

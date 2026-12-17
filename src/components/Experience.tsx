@@ -9,15 +9,15 @@ const Experience = () => {
       position: "Associate Director",
       period: "Jun 2026 – Present",
       location: "São Paulo, Brazil · Hybrid",
-      description: "I lead technology initiatives for agricultural commodities trading. I redesigned client and counterparty onboarding, cutting turnaround time by about 30%. I now lead work on purchase contracts, payment controls and SAP integration for the primary cost management project.",
-      technologies: ["SAP"]
+      description: "A redesign of client and counterparty onboarding cut turnaround time by about 30%. Current work focuses on purchase contracts, payment controls and SAP integration to track the cost of agricultural commodities.",
+      technologies: ["C#", ".NET", "Angular", "AWS", "PostgreSQL", "SQL Server", "IaC", "SAP"]
     },
     {
       company: "Mottu",
       position: "Senior Software Engineer",
       period: "Sep 2024 – May 2026",
       location: "São Paulo, Brazil · Hybrid",
-      description: "I resolved a R$1 million stock discrepancy across financial systems and led the move to a ledger that made individual inventory movements easier to trace and audit. I built distributed services to keep warehouse and financial records in sync.",
+      description: "Reconciling warehouse and financial records resolved a R$1 million inventory discrepancy. A new inventory ledger made individual stock movements easier to trace and audit.",
       technologies: [".NET", "C#", "RabbitMQ", "Redis", "PostgreSQL", "MongoDB"]
     },
     {
@@ -25,7 +25,7 @@ const Experience = () => {
       position: "Software Engineer",
       period: "Jul 2023 – Aug 2024",
       location: "São Paulo, Brazil · Remote",
-      description: "I built .NET microservices for financial products, used Redis to cache frequent queries and connected services through Kafka. I also worked with MongoDB and maintained CI/CD pipelines using Terraform.",
+      description: "Financial microservices built with .NET used Kafka for asynchronous messaging, Redis to cache frequent queries and MongoDB for storage. Terraform supported infrastructure provisioning through CI/CD pipelines.",
       technologies: [".NET", "MongoDB", "Kafka", "C#", "Azure DevOps", "Redis", "Terraform"]
     },
     {
@@ -33,8 +33,8 @@ const Experience = () => {
       position: "Junior Software Engineer",
       period: "Jan 2021 – Jul 2023",
       location: "Remote",
-      description: "I maintained legacy .NET Framework applications, optimized batch jobs and managed Oracle and SQL Server databases. I also supported AWS workloads using Lambda, EC2 and RDS.",
-      technologies: [".NET", "C#", "VB.NET", "WCF", "Oracle DB", "MSSQL", "AWS", "Python"]
+      description: "Work on legacy .NET Framework applications included optimizing batch jobs and maintaining Oracle and SQL Server databases. Cloud operations covered AWS Lambda, EC2 and RDS.",
+      technologies: [".NET", "C#", "VB.NET", "WCF", "Oracle DB", "SQL Server", "AWS", "Python"]
     }
   ];
 
